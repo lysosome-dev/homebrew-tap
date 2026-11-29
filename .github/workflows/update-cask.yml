@@ -75,6 +75,8 @@ jobs:
           brew update --quiet
           mkdir -p "$(brew --repository)/Library/Taps/lysosome-dev"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/lysosome-dev/homebrew-tap"
+          # Current Homebrew refuses to load casks from untrusted taps.
+          brew trust lysosome-dev/tap
 
       - name: Style, audit and install with Homebrew
         run: |

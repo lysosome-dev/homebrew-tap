@@ -22,5 +22,7 @@ jobs:
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/lysosome-dev"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/lysosome-dev/homebrew-tap"
+          # Current Homebrew refuses to load casks from untrusted taps.
+          brew trust lysosome-dev/tap
       - run: brew style Casks/
       - run: brew audit --cask --online --strict lysosome-dev/tap/lysosome-app
