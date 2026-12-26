@@ -6,13 +6,13 @@ brew install lysosome-dev/tap/lysosome
 
 Installs the [lysosome CLI](https://github.com/lysosome-dev/cli) with its man pages and bash/zsh/fish completions.
 
-## The desktop app (beta)
+## The desktop app
 
 ```bash
 brew install --cask lysosome-dev/tap/lysosome-app
 ```
 
-Installs the free beta of the lysosome app for Mac (Apple silicon or Intel, macOS 11+) and the CLI with it. `brew uninstall --zap --cask lysosome-app` also removes its settings and caches.
+Installs lysosome for Mac (Apple silicon or Intel, macOS 11+) and the CLI with it. The app has a 14-day free trial. After it, scanning, alerts and Undo stay free; one-click cleanup and scheduled rules need a [one-time license](https://lysosome.dev/?utm_source=homebrew-tap&utm_medium=referral&utm_campaign=mac-listings#pricing). `brew uninstall --zap --cask lysosome-app` also removes its settings and caches.
 
 The app updates itself, so the cask sets `auto_updates true`: a plain `brew upgrade` leaves it alone, while `brew upgrade --greedy` moves it to the newest build.
 
