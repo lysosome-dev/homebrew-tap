@@ -14,6 +14,7 @@ permissions:
 jobs:
   casks:
     runs-on: macos-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       # The runner image's Homebrew can lag; audit with the version users have.
